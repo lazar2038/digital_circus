@@ -1,0 +1,39 @@
+[
+  {
+    "wristGap": 0.0000067070294112194,
+    "device": {
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002503) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "rig": {
+        "bones": 18,
+        "clips": [
+          "Look",
+          "Blink"
+        ],
+        "skin": true,
+        "colors": true
+      },
+      "initialBytes": 1108994,
+      "transfers": [
+        [
+          "/assets/index-DnYkocHr.js",
+          200658
+        ],
+        [
+          "/assets/index-CWPUxAVP.css",
+          2771
+        ],
+        [
+          "/assets/pomni.glb",
+          904004
+        ]
+      ],
+      "canvas": [
+        1268,
+        550
+      ],
+      "deviceDPR": 1,
+      "renderDPR": 1
+    }
+  }
+]

@@ -1,0 +1,479 @@
+{
+  "beat": "goodbye",
+  "ended": true,
+  "tracking": [
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    }
+  ],
+  "turns": [
+    {
+      "side": "left",
+      "degrees": 30,
+      "source": "trigger"
+    },
+    {
+      "side": "right",
+      "degrees": -30,
+      "source": "trigger"
+    },
+    {
+      "side": "left",
+      "degrees": 30,
+      "source": "stick"
+    },
+    {
+      "side": "right",
+      "degrees": -30,
+      "source": "stick"
+    }
+  ],
+  "events": [
+    {
+      "id": "pedestal",
+      "side": "left",
+      "at": 7055.5
+    },
+    {
+      "id": "lookout",
+      "side": "right",
+      "at": 7830.5999999940395
+    },
+    {
+      "id": "door",
+      "side": "left",
+      "at": 9080.699999988079
+    },
+    {
+      "id": "horn",
+      "side": "right",
+      "at": 11889.09999999404
+    },
+    {
+      "id": "ribbon",
+      "side": "left",
+      "at": 15839.5
+    },
+    {
+      "id": "go",
+      "side": "right",
+      "at": 16605.09999999404
+    },
+    {
+      "id": "survey",
+      "side": "left",
+      "at": 22855.399999976158
+    },
+    {
+      "id": "trail",
+      "side": "right",
+      "at": 23631
+    },
+    {
+      "id": "bend",
+      "side": "left",
+      "at": 30873
+    },
+    {
+      "id": "cotton",
+      "side": "right",
+      "at": 35634.5
+    },
+    {
+      "id": "wiper",
+      "side": "left",
+      "at": 42889.29999998212
+    },
+    {
+      "id": "syrupAgain",
+      "side": "right",
+      "at": 49039.89999997616
+    },
+    {
+      "id": "bridge",
+      "side": "left",
+      "at": 54805.89999997616
+    },
+    {
+      "id": "tankMark",
+      "side": "right",
+      "at": 60047.89999997616
+    },
+    {
+      "id": "hat",
+      "side": "left",
+      "at": 67298.09999999404
+    },
+    {
+      "id": "rail",
+      "side": "right",
+      "at": 70031.39999997616
+    },
+    {
+      "id": "catch",
+      "side": "left",
+      "at": 73781.39999997616
+    },
+    {
+      "id": "cloud",
+      "side": "right",
+      "at": 82531.69999998808
+    },
+    {
+      "id": "wheels",
+      "side": "left",
+      "at": 85514.39999997616
+    },
+    {
+      "id": "support",
+      "side": "right",
+      "at": 86297.59999999404
+    },
+    {
+      "id": "tail",
+      "side": "left",
+      "at": 87072.69999998808
+    },
+    {
+      "id": "hand",
+      "side": "right",
+      "at": 89639.79999998212
+    },
+    {
+      "id": "village",
+      "side": "left",
+      "at": 93164.69999998808
+    },
+    {
+      "id": "spare",
+      "side": "right",
+      "at": 93914
+    },
+    {
+      "id": "testCube",
+      "side": "left",
+      "at": 94664.89999997616
+    },
+    {
+      "id": "take1",
+      "side": "right",
+      "at": 96798.29999998212
+    },
+    {
+      "id": "place1",
+      "side": "left",
+      "at": 97572.79999998212
+    },
+    {
+      "id": "reflect",
+      "side": "right",
+      "at": 99432.89999997616
+    },
+    {
+      "id": "mirror",
+      "side": "left",
+      "at": 100206.39999997616
+    },
+    {
+      "id": "take2",
+      "side": "right",
+      "at": 100972.5
+    },
+    {
+      "id": "place2",
+      "side": "left",
+      "at": 101739
+    },
+    {
+      "id": "board",
+      "side": "right",
+      "at": 103588.39999997616
+    },
+    {
+      "id": "take3",
+      "side": "left",
+      "at": 105547.5
+    },
+    {
+      "id": "place3",
+      "side": "right",
+      "at": 106323.89999997616
+    },
+    {
+      "id": "suspension",
+      "side": "left",
+      "at": 107098
+    },
+    {
+      "id": "answer",
+      "side": "right",
+      "at": 111649.39999997616
+    },
+    {
+      "id": "tap1",
+      "side": "left",
+      "at": 117714.69999998808
+    },
+    {
+      "id": "tap2",
+      "side": "right",
+      "at": 118495.39999997616
+    },
+    {
+      "id": "gateSign",
+      "side": "left",
+      "at": 119281.5
+    },
+    {
+      "id": "mountCastle",
+      "side": "right",
+      "at": 120064.29999998212
+    },
+    {
+      "id": "homeSign",
+      "side": "left",
+      "at": 120856.09999999404
+    },
+    {
+      "id": "mountHome",
+      "side": "right",
+      "at": 121630.89999997616
+    },
+    {
+      "id": "princess",
+      "side": "left",
+      "at": 126888.59999999404
+    },
+    {
+      "id": "pourCastle",
+      "side": "right",
+      "at": 127672.39999997616
+    },
+    {
+      "id": "home",
+      "side": "left",
+      "at": 130413.5
+    },
+    {
+      "id": "waveVillage",
+      "side": "right",
+      "at": 131189.19999998808
+    },
+    {
+      "id": "lastHorn",
+      "side": "left",
+      "at": 136414.39999997616
+    },
+    {
+      "id": "goodbye",
+      "side": "right",
+      "at": 141163.5
+    }
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002503) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

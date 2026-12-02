@@ -1,0 +1,26 @@
+{
+  "name": "two-honks",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "qa": "node scripts/playthrough.mjs",
+    "qa:xr": "node scripts/quest-test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "iwer": "2.9.2",
+    "playwright": "1.65.2",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  },
+  "private": true
+}

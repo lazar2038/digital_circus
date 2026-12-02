@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#21182d" />
+    <link rel="icon" href="data:," />
+    <title>Уровень 2 · Помни и Гаммигу · Два гудка</title>
+    <meta name="description" content="Уровень 2 игры «Цифровой цирк». Интерактивное 3D-приключение в Конфетном королевстве для браузера и Meta Quest." />
+  </head>
+  <body>
+    <main class="app">
+      <header class="bar">
+        <a class="brand" href="./"><span class="brandMark" data-icon="honk"></span><span>ПОМНИ И ГАММИГУ</span></a>
+      </header>
+      <section class="stage" aria-label="Игровая сцена">
+        <div class="viewport"></div>
+        <div class="scrim"></div>
+        <div class="scene-tag" hidden><span></span><p id="location"></p></div>
+        <div class="touch-layer" id="targets"></div>
+        <div class="titlecard">
+          <div class="chapter-label"><i></i> УРОВЕНЬ 2</div>
+          <h1>ДВА<br><em>ГУДКА</em><span>.</span></h1>
+          <p>Помни и Гаммигу</p>
+          <div class="pick-mode" role="group" aria-label="Выбор предметов">
+            <button type="button" data-picking="circles"><span data-icon="circle"></span> Кружочки</button>
+            <button type="button" data-picking="glow"><span data-icon="star"></span> Свечение</button>
+          </div>
+          <div class="launch">
+            <button class="primary" id="start" disabled><span data-icon="play"></span> Играть</button>
+            <button class="secondary" id="quest" disabled><span data-icon="quest"></span> Войти в VR</button>
+          </div>
+          <p class="xr-status" id="xr-status"></p>
+        </div>
+        <div class="speech" hidden aria-live="polite"><div class="speaker-mark" data-icon="voice"></div><div><strong id="speaker"></strong><p id="line"></p></div></div>
+        <div class="fade" aria-hidden="true"></div>
+        <div class="overlay" id="modal" hidden>
+          <div class="dialog">
+            <div class="dialog-icon" data-icon="pause"></div>
+            <h2 id="dialog-title">Пауза</h2>
+            <p id="dialog-copy"></p>
+            <button id="return-vr" class="primary" hidden><span data-icon="quest"></span> Вернуться в VR</button>
+            <p id="return-vr-status" hidden role="status"></p>
+            <button id="continue" class="primary"><span data-icon="play"></span> Продолжить</button>
+            <button id="replay" class="secondary"><span data-icon="replay"></span> Играть снова</button>
+            <div class="pick-mode" role="group" aria-label="Выбор предметов">
+              <button type="button" data-picking="circles"><span data-icon="circle"></span> Кружочки</button>
+              <button type="button" data-picking="glow"><span data-icon="star"></span> Свечение</button>
+            </div>
+            <button id="credit-button" class="linkbutton">Авторы</button>
+          </div>
+        </div>
+        <div class="overlay" id="credits" hidden>
+          <div class="dialog">
+            <h2>Авторы</h2>
+            <p>Персонажи и мир · Gooseworx / GLITCH Productions<br>Модель Помни · Plewr, CC0<br>Риг, остальные модели и игра · проект «Два гудка»<br>Русская речь · Silero, ручная разметка ударений</p>
+            <button class="secondary" id="credit-close">Закрыть</button>
+          </div>
+        </div>
+        <noscript>Для игры включите JavaScript.</noscript>
+      </section>
+      <footer class="bottom-bar">
+        <div class="journey" aria-label="Главы приключения">
+          <div class="chapter current"><span data-icon="gate"></span><span>Ворота</span></div>
+          <div class="chapter"><span data-icon="tracks"></span><span>Погоня</span></div>
+          <div class="chapter"><span data-icon="cloud"></span><span>Под картой</span></div>
+          <div class="chapter"><span data-icon="cube"></span><span>Три кубика</span></div>
+          <div class="chapter"><span data-icon="drop"></span><span>Сироп для всех</span></div>
+        </div>
+        <div class="toolbar">
+          <button class="utility" id="hint" aria-label="Повторить подсказку" title="Повторить подсказку" data-icon="hint" disabled></button>
+          <button class="utility" id="sound" aria-label="Выключить звук" title="Звук" data-icon="sound" aria-pressed="false"></button>
+          <button class="utility" id="enter-vr" aria-label="Продолжить в VR" title="Продолжить в VR" data-icon="quest" hidden></button>
+          <button class="utility" id="pause" aria-label="Пауза" title="Пауза" data-icon="pause" disabled></button>
+        </div>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

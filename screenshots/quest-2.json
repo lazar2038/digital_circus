@@ -1,0 +1,574 @@
+{
+  "beat": "horn",
+  "events": [
+    {
+      "id": "pedestal",
+      "side": "right",
+      "at": 5920.700000000012
+    },
+    {
+      "id": "lookout",
+      "side": "right",
+      "at": 11012.100000000035
+    },
+    {
+      "id": "door",
+      "side": "right",
+      "at": 14848
+    }
+  ],
+  "tracking": [
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    }
+  ],
+  "sections": [],
+  "immersive": true,
+  "ended": false,
+  "stageSize": [
+    2419,
+    1330
+  ],
+  "deviceDPR": 1,
+  "renderDPR": 1,
+  "renderer": "Adreno (TM) 650",
+  "browser": "Mozilla/5.0 (X11; Linux x86_64; Quest 2) AppleWebKit/537.36 (KHTML, like Gecko) OculusBrowser/152.1.0.34.52.1079628208 Chrome/152.0.7977.83 VR Safari/537.36",
+  "session": {
+    "events": [
+      {
+        "side": "right",
+        "hand": false,
+        "time": 141330.59999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 142127.8
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 148475.09999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 154744.7
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 160391.5
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 163076.8
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 167931.59999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 171052.5
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 174925.5
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 188847.39999999997
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 190216.3
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 192956.39999999997
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 197757.59999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 199994.59999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 202779.8
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 205418.2
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 211209.5
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 215807.8
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 220040.8
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 221555.09999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 222724.59999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 223459.59999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 224885.7
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 227291.5
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 229473
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 231868.3
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 235877.59999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 237381.7
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 241189.5
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 241668.89999999997
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 243918.3
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 246124.09999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 246445.09999999998
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 251434
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 255434.8
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 257647
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 258671.8
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 264407
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 267803.8
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 271702
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 275324.2
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 285322.2
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 289722
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 290488.89999999997
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 292249.6
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 301195
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 304402.3
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 308433.89999999997
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 314183.5
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 319075.1
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 320800.6
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 326720.7
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 331811.89999999997
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 335115.1
+      },
+      {
+        "side": "right",
+        "hand": false,
+        "time": 335647.8
+      }
+    ],
+    "frameRate": 90,
+    "layerType": "XRProjectionLayer",
+    "layer": [
+      2419,
+      1330
+    ]
+  },
+  "chase": {
+    "seconds": 31.08,
+    "frames": 2759,
+    "medianMs": 11.14,
+    "p95Ms": 11.5,
+    "maxCalls": 116,
+    "maxTriangles": 224684,
+    "canvasAtMeasure": [
+      2419,
+      1330
+    ]
+  },
+  "firstPlaythrough": {
+    "reachedFinal": true,
+    "route": "cotton",
+    "firstFinishSeconds": 300.0848,
+    "controller": "right",
+    "replayReachedCabin": true,
+    "lastObservedActions": [
+      "mountHome",
+      "princess",
+      "pourCastle",
+      "home",
+      "waveVillage",
+      "lastHorn",
+      "goodbye"
+    ]
+  }
+}

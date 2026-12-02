@@ -1,0 +1,71 @@
+{
+  "beat": "ribbon",
+  "ended": false,
+  "tracking": [
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    }
+  ],
+  "turns": [
+    {
+      "side": "left",
+      "degrees": 30
+    },
+    {
+      "side": "right",
+      "degrees": -30
+    }
+  ],
+  "events": [
+    {
+      "id": "pedestal",
+      "side": "left",
+      "at": 5552.5
+    },
+    {
+      "id": "lookout",
+      "side": "right",
+      "at": 6327.5
+    },
+    {
+      "id": "door",
+      "side": "left",
+      "at": 7103.5
+    },
+    {
+      "id": "horn",
+      "side": "right",
+      "at": 9060.59999999404
+    }
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002503) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

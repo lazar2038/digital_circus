@@ -1,0 +1,57 @@
+[
+  {
+    "route": "hills",
+    "touch": false,
+    "viewport": {
+      "width": 960,
+      "height": 640
+    },
+    "device": {
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "rig": {
+        "bones": 18,
+        "clips": [
+          "Look",
+          "Blink"
+        ],
+        "skin": true,
+        "colors": true
+      },
+      "initialBytes": 1109016,
+      "transfers": [
+        [
+          "/assets/index-BhAuSQ8Y.js",
+          200679
+        ],
+        [
+          "/assets/index-CWPUxAVP.css",
+          2771
+        ],
+        [
+          "/assets/pomni.glb",
+          904004
+        ]
+      ],
+      "canvas": [
+        534,
+        275
+      ],
+      "deviceDPR": 1,
+      "renderDPR": 0.6
+    },
+    "chaseMeasure": {
+      "duration": 31.13,
+      "n": 652,
+      "medianMs": 50,
+      "p95Ms": 83.3,
+      "maxCalls": 42,
+      "maxTriangles": 93208,
+      "fullChaseMaxCalls": 81,
+      "fullChaseMaxTriangles": 118262,
+      "overhead": 230.6
+    },
+    "seconds": 55.21,
+    "errors": []
+  }
+]

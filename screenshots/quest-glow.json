@@ -1,0 +1,467 @@
+{
+  "beat": "goodbye",
+  "ended": true,
+  "tracking": [
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    },
+    {
+      "side": "left",
+      "type": "controller"
+    },
+    {
+      "side": "right",
+      "type": "controller"
+    },
+    {
+      "side": "left",
+      "type": "hand"
+    },
+    {
+      "side": "right",
+      "type": "hand"
+    }
+  ],
+  "turns": [
+    {
+      "side": "left",
+      "degrees": 30
+    },
+    {
+      "side": "right",
+      "degrees": -30
+    }
+  ],
+  "events": [
+    {
+      "id": "pedestal",
+      "side": "left",
+      "at": 5420.800000011921
+    },
+    {
+      "id": "lookout",
+      "side": "right",
+      "at": 6211.5
+    },
+    {
+      "id": "door",
+      "side": "left",
+      "at": 6970.0999999940395
+    },
+    {
+      "id": "horn",
+      "side": "right",
+      "at": 8928.90000000596
+    },
+    {
+      "id": "ribbon",
+      "side": "left",
+      "at": 12887.200000017881
+    },
+    {
+      "id": "go",
+      "side": "right",
+      "at": 13661.800000011921
+    },
+    {
+      "id": "survey",
+      "side": "left",
+      "at": 19920
+    },
+    {
+      "id": "trail",
+      "side": "right",
+      "at": 20704
+    },
+    {
+      "id": "bend",
+      "side": "left",
+      "at": 27961.90000000596
+    },
+    {
+      "id": "cotton",
+      "side": "right",
+      "at": 32711.80000001192
+    },
+    {
+      "id": "wiper",
+      "side": "left",
+      "at": 39960.30000001192
+    },
+    {
+      "id": "syrupAgain",
+      "side": "right",
+      "at": 46120
+    },
+    {
+      "id": "bridge",
+      "side": "left",
+      "at": 51870.70000001788
+    },
+    {
+      "id": "tankMark",
+      "side": "right",
+      "at": 57128.5
+    },
+    {
+      "id": "hat",
+      "side": "left",
+      "at": 64387.30000001192
+    },
+    {
+      "id": "rail",
+      "side": "right",
+      "at": 67181.70000001788
+    },
+    {
+      "id": "catch",
+      "side": "left",
+      "at": 70937.59999999404
+    },
+    {
+      "id": "cloud",
+      "side": "right",
+      "at": 79694.80000001192
+    },
+    {
+      "id": "wheels",
+      "side": "left",
+      "at": 82653
+    },
+    {
+      "id": "support",
+      "side": "right",
+      "at": 83419.80000001192
+    },
+    {
+      "id": "tail",
+      "side": "left",
+      "at": 84187.40000000596
+    },
+    {
+      "id": "hand",
+      "side": "right",
+      "at": 86736.5
+    },
+    {
+      "id": "village",
+      "side": "left",
+      "at": 90286.20000001788
+    },
+    {
+      "id": "spare",
+      "side": "right",
+      "at": 91061.80000001192
+    },
+    {
+      "id": "testCube",
+      "side": "left",
+      "at": 91844.40000000596
+    },
+    {
+      "id": "take1",
+      "side": "right",
+      "at": 93994.80000001192
+    },
+    {
+      "id": "place1",
+      "side": "left",
+      "at": 94769.59999999404
+    },
+    {
+      "id": "reflect",
+      "side": "right",
+      "at": 96620.20000001788
+    },
+    {
+      "id": "mirror",
+      "side": "left",
+      "at": 97394.90000000596
+    },
+    {
+      "id": "take2",
+      "side": "right",
+      "at": 98162
+    },
+    {
+      "id": "place2",
+      "side": "left",
+      "at": 98928.20000001788
+    },
+    {
+      "id": "board",
+      "side": "right",
+      "at": 100786.20000001788
+    },
+    {
+      "id": "take3",
+      "side": "left",
+      "at": 102768.5
+    },
+    {
+      "id": "place3",
+      "side": "right",
+      "at": 103535.70000001788
+    },
+    {
+      "id": "suspension",
+      "side": "left",
+      "at": 104294.5
+    },
+    {
+      "id": "answer",
+      "side": "right",
+      "at": 108845.09999999404
+    },
+    {
+      "id": "tap1",
+      "side": "left",
+      "at": 114903.20000001788
+    },
+    {
+      "id": "tap2",
+      "side": "right",
+      "at": 115668.40000000596
+    },
+    {
+      "id": "gateSign",
+      "side": "left",
+      "at": 116436.20000001788
+    },
+    {
+      "id": "mountCastle",
+      "side": "right",
+      "at": 117201.70000001788
+    },
+    {
+      "id": "homeSign",
+      "side": "left",
+      "at": 117960.80000001192
+    },
+    {
+      "id": "mountHome",
+      "side": "right",
+      "at": 118727.09999999404
+    },
+    {
+      "id": "princess",
+      "side": "left",
+      "at": 123978.20000001788
+    },
+    {
+      "id": "pourCastle",
+      "side": "right",
+      "at": 124751.70000001788
+    },
+    {
+      "id": "home",
+      "side": "left",
+      "at": 127511.30000001192
+    },
+    {
+      "id": "waveVillage",
+      "side": "right",
+      "at": 128286.30000001192
+    },
+    {
+      "id": "lastHorn",
+      "side": "left",
+      "at": 133544.59999999404
+    },
+    {
+      "id": "goodbye",
+      "side": "right",
+      "at": 138303.59999999404
+    }
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002503) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

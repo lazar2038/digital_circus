@@ -1,0 +1,132 @@
+[
+  {
+    "route": "hills",
+    "touch": false,
+    "picking": "circles",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "device": {
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002503) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "rig": {
+        "bones": 18,
+        "clips": [
+          "Look",
+          "Blink"
+        ],
+        "skin": true,
+        "colors": true
+      },
+      "initialBytes": 1113069,
+      "transfers": [
+        [
+          "/assets/index-Dut9Lq_L.js",
+          204379
+        ],
+        [
+          "/assets/index-DwA6jq8C.css",
+          2991
+        ],
+        [
+          "/assets/pomni.glb",
+          904004
+        ]
+      ],
+      "canvas": [
+        1268,
+        550
+      ],
+      "deviceDPR": 1,
+      "renderDPR": 1
+    },
+    "sections": [
+      6.88,
+      55.92,
+      13.15,
+      16.74,
+      19.65
+    ],
+    "wristGap": 0.000007480922716514286,
+    "total": 112.34,
+    "actions": 51,
+    "chaseMeasure": {
+      "duration": 31.16,
+      "n": 3707,
+      "medianMs": 8.3,
+      "p95Ms": 8.5,
+      "maxCalls": 43,
+      "maxTriangles": 111320,
+      "fullChaseMaxCalls": 83,
+      "fullChaseMaxTriangles": 136374,
+      "overhead": 584
+    },
+    "errors": []
+  },
+  {
+    "route": "cotton",
+    "touch": true,
+    "picking": "circles",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "device": {
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002503) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "rig": {
+        "bones": 18,
+        "clips": [
+          "Look",
+          "Blink"
+        ],
+        "skin": true,
+        "colors": true
+      },
+      "initialBytes": 1113097,
+      "transfers": [
+        [
+          "/assets/index-Bwmhw6cb.js",
+          204407
+        ],
+        [
+          "/assets/index-DwA6jq8C.css",
+          2991
+        ],
+        [
+          "/assets/pomni.glb",
+          904004
+        ]
+      ],
+      "canvas": [
+        1197,
+        442
+      ],
+      "deviceDPR": 2,
+      "renderDPR": 1.45
+    },
+    "sections": [
+      7.77,
+      61.14,
+      13.21,
+      18.92,
+      23.83
+    ],
+    "wristGap": 0.00013921981294898943,
+    "total": 124.87,
+    "actions": 51,
+    "chaseMeasure": {
+      "duration": 31.15,
+      "n": 3710,
+      "medianMs": 8.3,
+      "p95Ms": 8.5,
+      "maxCalls": 43,
+      "maxTriangles": 111404,
+      "fullChaseMaxCalls": 83,
+      "fullChaseMaxTriangles": 136374,
+      "overhead": 473.4
+    },
+    "errors": []
+  }
+]

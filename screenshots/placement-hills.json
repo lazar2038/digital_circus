@@ -1,0 +1,67 @@
+[
+  {
+    "route": "hills",
+    "touch": false,
+    "picking": "circles",
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "device": {
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002503) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "rig": {
+        "bones": 18,
+        "clips": [
+          "Look",
+          "Blink"
+        ],
+        "skin": true,
+        "colors": true
+      },
+      "initialBytes": 1114724,
+      "transfers": [
+        [
+          "/assets/index-F_KJMHN-.js",
+          205947
+        ],
+        [
+          "/assets/index-DwA6jq8C.css",
+          2991
+        ],
+        [
+          "/assets/pomni.glb",
+          904004
+        ]
+      ],
+      "canvas": [
+        1268,
+        550
+      ],
+      "deviceDPR": 1,
+      "renderDPR": 1
+    },
+    "sections": [
+      7.32,
+      56.38,
+      12.68,
+      16.57,
+      19.63
+    ],
+    "wristGap": 0.000007709054403624787,
+    "total": 112.58,
+    "actions": 51,
+    "chaseMeasure": {
+      "duration": 31.16,
+      "n": 3625,
+      "medianMs": 8.3,
+      "p95Ms": 8.5,
+      "maxCalls": 43,
+      "maxTriangles": 111428,
+      "fullChaseMaxCalls": 83,
+      "fullChaseMaxTriangles": 136590,
+      "overhead": 599.9
+    },
+    "errors": []
+  }
+]
