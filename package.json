@@ -7,7 +7,9 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "qa": "node scripts/playthrough.mjs",
-    "qa:xr": "node scripts/quest-test.mjs"
+    "qa:xr": "node scripts/quest-test.mjs",
+    "qa:campaign": "node scripts/campaign-test.mjs",
+    "qa:campaign:xr": "node scripts/campaign-quest.mjs"
   },
   "keywords": [],
   "author": "",

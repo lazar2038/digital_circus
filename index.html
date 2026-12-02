@@ -11,7 +11,8 @@
   <body>
     <main class="app">
       <header class="bar">
-        <a class="brand" href="./"><span class="brandMark" data-icon="honk"></span><span>ПОМНИ И ГАММИГУ</span></a>
+        <a class="brand" href="./"><span class="brandMark" data-icon="honk"></span><span id="brand-name">ПОМНИ И ГАММИГУ</span></a>
+        <button id="level-menu" class="secondary level-button" type="button"><span data-icon="levels"></span> Уровни</button>
       </header>
       <section class="stage" aria-label="Игровая сцена">
         <div class="viewport"></div>
@@ -19,7 +20,7 @@
         <div class="scene-tag" hidden><span></span><p id="location"></p></div>
         <div class="touch-layer" id="targets"></div>
         <div class="titlecard">
-          <div class="chapter-label"><i></i> УРОВЕНЬ 2</div>
+          <div class="chapter-label"><i></i><span id="level-number">УРОВЕНЬ 2</span></div>
           <h1>ДВА<br><em>ГУДКА</em><span>.</span></h1>
           <p>Помни и Гаммигу</p>
           <div class="pick-mode" role="group" aria-label="Выбор предметов">
@@ -33,6 +34,8 @@
           <p class="xr-status" id="xr-status"></p>
         </div>
         <div class="speech" hidden aria-live="polite"><div class="speaker-mark" data-icon="voice"></div><div><strong id="speaker"></strong><p id="line"></p></div></div>
+        <div id="action-cue" class="action-cue" hidden></div>
+        <div id="action-note" class="action-note" role="status" hidden></div>
         <div class="fade" aria-hidden="true"></div>
         <div class="overlay" id="modal" hidden>
           <div class="dialog">
@@ -42,18 +45,26 @@
             <button id="return-vr" class="primary" hidden><span data-icon="quest"></span> Вернуться в VR</button>
             <p id="return-vr-status" hidden role="status"></p>
             <button id="continue" class="primary"><span data-icon="play"></span> Продолжить</button>
+            <button id="next-level" class="primary" hidden><span data-icon="next"></span> Следующий уровень</button>
             <button id="replay" class="secondary"><span data-icon="replay"></span> Играть снова</button>
             <div class="pick-mode" role="group" aria-label="Выбор предметов">
               <button type="button" data-picking="circles"><span data-icon="circle"></span> Кружочки</button>
               <button type="button" data-picking="glow"><span data-icon="star"></span> Свечение</button>
             </div>
-            <button id="credit-button" class="linkbutton">Авторы</button>
+            <div class="dialog-links"><button id="pause-levels" class="linkbutton">Уровни</button><button id="credit-button" class="linkbutton">Авторы</button></div>
           </div>
+        </div>
+        <div class="overlay" id="level-picker" hidden>
+          <section class="level-picker" aria-label="Уровни">
+            <div class="picker-header"><h2>Уровни</h2><button id="close-levels" class="utility" data-icon="exit" aria-label="Закрыть меню уровней"></button></div>
+            <div id="level-list" class="level-list"></div>
+            <p id="level-error" role="status" hidden></p>
+          </section>
         </div>
         <div class="overlay" id="credits" hidden>
           <div class="dialog">
             <h2>Авторы</h2>
-            <p>Персонажи и мир · Gooseworx / GLITCH Productions<br>Модель Помни · Plewr, CC0<br>Риг, остальные модели и игра · проект «Два гудка»<br>Русская речь · Silero, ручная разметка ударений</p>
+            <p>Персонажи и мир · Gooseworx / GLITCH Productions<br>Модель Помни · Plewr, CC0<br>Риг, остальные модели и игра · проект «Цифровой цирк»<br>Русская речь · Silero, ручная разметка ударений</p>
             <button class="secondary" id="credit-close">Закрыть</button>
           </div>
         </div>

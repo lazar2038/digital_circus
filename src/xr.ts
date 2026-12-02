@@ -87,6 +87,7 @@ export class Quest {
     rig.add(this.comfort)
   }
   get activeSession(){return this.session}
+  attach(scene:T.Scene){scene.add(this.targetLayer)}
   async available(){
     if (!isSecureContext || !navigator.xr) return false
     return await navigator.xr.isSessionSupported('immersive-vr').catch(()=>false)
@@ -291,7 +292,7 @@ export class Quest {
     return this.pickObject(this.aimWorld,near)??key
   }
 
-  update(frame:XRFrame|undefined,anchor:T.Vector3,yaw:number,key:string,time:number,tasks:XRTask[],muted:boolean,paused:boolean,ended:boolean){
+  update(frame:XRFrame|undefined,anchor:T.Vector3,yaw:number,key:string,time:number,tasks:XRTask[],muted:boolean,paused:boolean,ended:boolean,hasNext=false){
     const reference=this.renderer.xr.getReferenceSpace()
     if(!frame || !reference || !this.session) return
     const viewer=frame.getViewerPose(reference)
@@ -345,6 +346,8 @@ export class Quest {
       mTasks.push({id:'xrCircles',icon:'circle',label:'Кружочки',at:headPoint(v(-.28,.14,-1.30))})
       mTasks.push({id:'xrGlow',icon:'star',label:'Свечение',at:headPoint(v(.28,.14,-1.30))})
     }
+    if(ended&&hasNext)mTasks.push({id:'xrNextLevel',icon:'next',label:'Следующий уровень',at:headPoint(v(.30,-.1,-1.3))})
+    if(paused||ended)mTasks.push({id:'xrLevels',icon:'levels',label:'Уровни',at:headPoint(v(-.30,-.10,-1.30))})
     settings.forEach(([id,icon,label],i)=>mTasks.push({
       id,icon:id==='xrMute'&&muted?'mute':id==='xrMode'&&this.objectMode?'star':icon,label,
       at:headPoint(v((i-(settings.length-1)/2)*.190+.19,-.74,-1.34)),

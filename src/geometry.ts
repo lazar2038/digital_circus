@@ -66,6 +66,7 @@ export function bake(g: T.Group) {
   const merged = mergeGeometries(parts)
   parts.forEach(part => part.dispose())
   g.clear()
+  merged.userData.stageOwned=true
   g.add(new T.Mesh(merged, baked))
 }
 

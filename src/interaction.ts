@@ -135,4 +135,10 @@ export class Props {
     }
     for(let i=used;i<this.outline.length;i++)this.outline[i].rim.visible=this.outline[i].halo.visible=false
   }
+
+  dispose(){
+    for(const {rim,halo} of this.outline){rim.material.dispose();halo.material.dispose()}
+    this.glow.removeFromParent()
+    this.glow.clear()
+  }
 }

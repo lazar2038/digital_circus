@@ -1,0 +1,83 @@
+{
+  "levels": [
+    {
+      "level": 7,
+      "mode": "touch-glow",
+      "pace": "direct-controls",
+      "seconds": 29.16,
+      "actions": 21,
+      "marks": [
+        6.08,
+        5.34,
+        4.33,
+        4.93,
+        8.61
+      ],
+      "flags": [
+        "digCanal",
+        "sandTower",
+        "paperBoat",
+        "repeatBoat",
+        "mapPier",
+        "mapBarrel",
+        "mapTower",
+        "mapCorner",
+        "pierDoor",
+        "clueShell",
+        "clueThread",
+        "followClues",
+        "seeOffice",
+        "ignorePromise",
+        "checkRed",
+        "showJax",
+        "jaxRed",
+        "stopTrick",
+        "takeHandle",
+        "stayJax",
+        "jumpWave"
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002503) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "level": 9,
+      "mode": "touch-glow",
+      "pace": "direct-controls",
+      "seconds": 31.55,
+      "actions": 23,
+      "marks": [
+        6.12,
+        6.2,
+        5.84,
+        6.76,
+        6.72
+      ],
+      "flags": [
+        "seeCopies",
+        "firstPost",
+        "postRight",
+        "hangLamp",
+        "homeBow",
+        "homeBell",
+        "homeHinge",
+        "hearFriend",
+        "answerFriend",
+        "findJax",
+        "sitShadow",
+        "nosePage",
+        "frogPage",
+        "mittPage",
+        "closeAlbum",
+        "moveLamp",
+        "pillowCenter",
+        "pillowSide",
+        "wideEntry",
+        "waitShadow",
+        "backToRing",
+        "caineChair",
+        "finalBell"
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002503) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  ],
+  "transitions": []
+}

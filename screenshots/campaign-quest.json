@@ -1,0 +1,373 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "actions": 35,
+      "seconds": 75.76,
+      "resumed": true,
+      "turns": [
+        {
+          "side": "left",
+          "degrees": 30,
+          "source": "stick"
+        },
+        {
+          "side": "right",
+          "degrees": -30,
+          "source": "stick"
+        }
+      ],
+      "flags": [
+        "shoes",
+        "nameWheel",
+        "knockDrum",
+        "nameCard",
+        "greet",
+        "wristBow",
+        "peekScreen",
+        "foundHand",
+        "exchangeRattle",
+        "bringHand",
+        "bringPart",
+        "shortArm",
+        "longArm",
+        "freeSpool",
+        "mirrorDoor",
+        "tryDoor",
+        "fanBow",
+        "phoneBow",
+        "copierBow",
+        "printRing",
+        "officeLoop",
+        "markedFan",
+        "backPrint",
+        "backPhone",
+        "officeReturn",
+        "ribbonChair",
+        "secondPlate",
+        "receiveBun",
+        "sitDinner"
+      ],
+      "picking": "circles",
+      "immersive": true
+    },
+    {
+      "level": 3,
+      "actions": 25,
+      "seconds": 61.46,
+      "resumed": true,
+      "turns": [
+        {
+          "side": "left",
+          "degrees": 30,
+          "source": "stick"
+        },
+        {
+          "side": "right",
+          "degrees": -30,
+          "source": "stick"
+        }
+      ],
+      "flags": [
+        "teaDoor",
+        "waltzDoor",
+        "takeRoyalHand",
+        "openQuietDoor",
+        "crankAudio",
+        "testTick",
+        "testCreak",
+        "testTune",
+        "liftRug",
+        "takeKey",
+        "lampMiddle",
+        "lampSide",
+        "lampReveal",
+        "rideLift",
+        "seeFirefly",
+        "lightOne",
+        "lightTwo",
+        "lightThree",
+        "royalGuide",
+        "insertKey",
+        "openMusic",
+        "findCord",
+        "giveMartha",
+        "teaPartition",
+        "startWaltz"
+      ],
+      "picking": "circles",
+      "immersive": true
+    },
+    {
+      "level": 4,
+      "actions": 27,
+      "seconds": 54.89,
+      "resumed": true,
+      "turns": [
+        {
+          "side": "left",
+          "degrees": 30,
+          "source": "stick"
+        },
+        {
+          "side": "right",
+          "degrees": -30,
+          "source": "stick"
+        }
+      ],
+      "flags": [
+        "apron",
+        "showOrder",
+        "firstBell",
+        "freeTray",
+        "bottomBun",
+        "cheeseSlice",
+        "closeBun",
+        "noPickle",
+        "showGuest",
+        "serveWindow",
+        "answerBell",
+        "receiveCart",
+        "unrollTicket",
+        "takeShift",
+        "stationBun",
+        "stationFilling",
+        "stationBox",
+        "sampleBox",
+        "turnPack",
+        "batch",
+        "foodTrain",
+        "readTea",
+        "closeDiner",
+        "gangleTea"
+      ],
+      "picking": "circles",
+      "immersive": true
+    },
+    {
+      "level": 5,
+      "actions": 23,
+      "seconds": 54.51,
+      "resumed": true,
+      "turns": [
+        {
+          "side": "left",
+          "degrees": 30,
+          "source": "stick"
+        },
+        {
+          "side": "right",
+          "degrees": -30,
+          "source": "stick"
+        }
+      ],
+      "flags": [
+        "starCard",
+        "ballCard",
+        "batStar",
+        "joinCards",
+        "openNight",
+        "longEars",
+        "centerStar",
+        "mittBorrow",
+        "cleanLens",
+        "rememberStar",
+        "seeDrop",
+        "highToss",
+        "lowToss",
+        "checkBases",
+        "passJax",
+        "mapField",
+        "inviteRagatha",
+        "finalPass",
+        "drawPass",
+        "earBadge",
+        "stampMatch"
+      ],
+      "picking": "circles",
+      "immersive": true
+    },
+    {
+      "level": 6,
+      "actions": 24,
+      "seconds": 49.28,
+      "resumed": true,
+      "turns": [
+        {
+          "side": "left",
+          "degrees": 30,
+          "source": "stick"
+        },
+        {
+          "side": "right",
+          "degrees": -30,
+          "source": "stick"
+        }
+      ],
+      "flags": [
+        "seeLeft",
+        "seeRight",
+        "firstRabbit",
+        "rabbitEars",
+        "closeLamp",
+        "middleLamp",
+        "shrinkShadow",
+        "throughTiny",
+        "pauseCurtain",
+        "fixRibbon",
+        "fixHinge",
+        "testNewDoor",
+        "helpDoor",
+        "doorReturn",
+        "roleEars",
+        "roleRibbon",
+        "roleHinge",
+        "rollTroupe",
+        "openAward",
+        "seeMing",
+        "mingNear",
+        "mingBow"
+      ],
+      "picking": "circles",
+      "immersive": true
+    },
+    {
+      "level": 7,
+      "actions": 23,
+      "seconds": 46.73,
+      "resumed": true,
+      "turns": [
+        {
+          "side": "left",
+          "degrees": 30,
+          "source": "stick"
+        },
+        {
+          "side": "right",
+          "degrees": -30,
+          "source": "stick"
+        }
+      ],
+      "flags": [
+        "digCanal",
+        "sandTower",
+        "paperBoat",
+        "repeatBoat",
+        "mapPier",
+        "mapBarrel",
+        "mapTower",
+        "mapCorner",
+        "pierDoor",
+        "clueShell",
+        "clueWheel",
+        "clueThread",
+        "followClues",
+        "seeOffice",
+        "ignorePromise",
+        "checkBlue",
+        "checkRed",
+        "showJax",
+        "jaxRed",
+        "stopTrick",
+        "takeHandle",
+        "stayRagatha",
+        "smoothWave"
+      ],
+      "picking": "circles",
+      "immersive": true
+    },
+    {
+      "level": 8,
+      "actions": 28,
+      "seconds": 63.36,
+      "resumed": true,
+      "turns": [
+        {
+          "side": "left",
+          "degrees": 30,
+          "source": "stick"
+        },
+        {
+          "side": "right",
+          "degrees": -30,
+          "source": "stick"
+        }
+      ],
+      "flags": [
+        "catchPoster",
+        "posterDot",
+        "posterLine",
+        "posterArc",
+        "toFort",
+        "pickArc",
+        "cupStart",
+        "cupEnd",
+        "liftCup",
+        "wideGrip",
+        "testDrawer",
+        "doorBottom",
+        "doorTop",
+        "mirrorLine",
+        "addGrip",
+        "drawOpen",
+        "buildShelf",
+        "buildHook",
+        "useHook",
+        "catchCurtain",
+        "waitCaine",
+        "seeConsole",
+        "lampArc",
+        "kingSeat",
+        "lightHome"
+      ],
+      "picking": "circles",
+      "immersive": true
+    },
+    {
+      "level": 9,
+      "actions": 24,
+      "seconds": 49.79,
+      "resumed": true,
+      "turns": [
+        {
+          "side": "left",
+          "degrees": 30,
+          "source": "stick"
+        },
+        {
+          "side": "right",
+          "degrees": -30,
+          "source": "stick"
+        }
+      ],
+      "flags": [
+        "seeCopies",
+        "firstPost",
+        "postLeft",
+        "hangLamp",
+        "homeBow",
+        "homeBell",
+        "homeHinge",
+        "hearFriend",
+        "answerFriend",
+        "findJax",
+        "sitShadow",
+        "nosePage",
+        "frogPage",
+        "mittPage",
+        "closeAlbum",
+        "moveLamp",
+        "pillowCenter",
+        "pillowSide",
+        "wideEntry",
+        "waitShadow",
+        "backToRing",
+        "caineChair",
+        "finalStars"
+      ],
+      "picking": "circles",
+      "immersive": true
+    }
+  ],
+  "device": "Meta Quest 2 emulator (IWER)"
+}

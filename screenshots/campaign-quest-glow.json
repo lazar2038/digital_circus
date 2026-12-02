@@ -1,0 +1,98 @@
+{
+  "levels": [
+    {
+      "level": 8,
+      "actions": 28,
+      "seconds": 58.47,
+      "resumed": true,
+      "turns": [
+        {
+          "side": "left",
+          "degrees": 30,
+          "source": "stick"
+        },
+        {
+          "side": "right",
+          "degrees": -30,
+          "source": "stick"
+        }
+      ],
+      "flags": [
+        "catchPoster",
+        "posterDot",
+        "posterLine",
+        "posterArc",
+        "toFort",
+        "pickArc",
+        "cupStart",
+        "cupEnd",
+        "liftCup",
+        "narrowGrip",
+        "testDrawer",
+        "doorBottom",
+        "doorTop",
+        "mirrorLine",
+        "addGrip",
+        "drawOpen",
+        "buildShelf",
+        "buildHook",
+        "makeBridge",
+        "catchCurtain",
+        "waitCaine",
+        "seeConsole",
+        "lampArc",
+        "kingSeat",
+        "lightHome"
+      ],
+      "picking": "glow",
+      "immersive": true
+    },
+    {
+      "level": 9,
+      "actions": 24,
+      "seconds": 51.59,
+      "resumed": false,
+      "turns": [
+        {
+          "side": "left",
+          "degrees": 30,
+          "source": "stick"
+        },
+        {
+          "side": "right",
+          "degrees": -30,
+          "source": "stick"
+        }
+      ],
+      "flags": [
+        "seeCopies",
+        "firstPost",
+        "postRight",
+        "hangLamp",
+        "homeBow",
+        "homeBell",
+        "homeHinge",
+        "hearFriend",
+        "answerFriend",
+        "findJax",
+        "sitShadow",
+        "nosePage",
+        "frogPage",
+        "mittPage",
+        "closeAlbum",
+        "moveLamp",
+        "pillowCenter",
+        "pillowSide",
+        "wideEntry",
+        "waitShadow",
+        "backToRing",
+        "caineChair",
+        "finalShadows"
+      ],
+      "picking": "glow",
+      "immersive": true
+    }
+  ],
+  "transition": "8 → 9",
+  "device": "Meta Quest 2 emulator (IWER)"
+}
